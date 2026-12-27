@@ -1,0 +1,22 @@
+spec_id,variant_id,category,brand,model,mount_style,nominal_bore_mm,recommended_clearance_mm,recommended_cutout_mm,front_keepout,rear_keepout,min_panel_thickness_mm,max_panel_thickness_mm
+sanwa-obsf-30,solid,pushbutton,Sanwa Denshi,OBSF-30 Solid Snap-in,snap_fit,30,0.1,30.1,Ø33.2 mm,Ø32.0 mm,1,3.2
+sanwa-obsf-30,clear,pushbutton,Sanwa Denshi,Clear / Translucent (OBSC-30),snap_fit,30,0.25,30.25,Ø33.4 mm,Ø32.2 mm,1.2,3
+sanwa-obsf-24,solid,pushbutton,Sanwa Denshi,OBSF-24 Solid Snap-in,snap_fit,24,0.1,24.1,Ø27.0 mm,Ø26.0 mm,1,3.2
+sanwa-obsf-24,clear,pushbutton,Sanwa Denshi,Clear / Translucent (OBSC-24),snap_fit,24,0.25,24.25,Ø27.2 mm,Ø26.2 mm,1.2,3
+sanwa-obsn-30,standard,pushbutton,Sanwa Denshi,OBSN-30 Screw-in,threaded_nut,30,0.15,30.15,Ø34.0 mm,Ø37.0 mm,1,8
+sanwa-obsn-24,standard,pushbutton,Sanwa Denshi,OBSN-24 Screw-in,threaded_nut,24,0.15,24.15,Ø27.2 mm,Ø29.8 mm,1,8
+seimitsu-ps14-30,snap_in,pushbutton,Seimitsu,PS-14-G 30mm Snap-in,snap_fit,30,0.1,30.1,Ø33.5 mm,Ø32.0 mm,1.2,3.2
+seimitsu-ps14-30,screw_in,pushbutton,Seimitsu,PS-14-KN 30mm Screw-in,threaded_nut,30,0.15,30.15,Ø34.5 mm,Ø36.8 mm,1,7.5
+seimitsu-ps14-24,snap_in,pushbutton,Seimitsu,PS-14-D 24mm Snap-in,snap_fit,24,0.1,24.1,Ø27.0 mm,Ø26.0 mm,1.2,3.2
+seimitsu-ps14-24,screw_in,pushbutton,Seimitsu,PS-14-DN-K 24mm Screw-in,threaded_nut,24,0.15,24.15,Ø27.5 mm,Ø29.6 mm,1,7.5
+crown-sdb-202-30,standard,pushbutton,Samducksa / Crown,SDB-202 30mm Screw-in,threaded_nut,30,0.15,30.15,Ø34.2 mm,Ø36.6 mm,1,9.5
+crown-sdb-202-24,standard,pushbutton,Samducksa / Crown,SDB-202 24mm Screw-in,threaded_nut,24,0.15,24.15,Ø27.3 mm,Ø29.5 mm,1,9.5
+il-psl-28,long_stem,pushbutton,Industrias Lorenzo (IL) / Happ,IL / Happ 28mm Long-Stem Screw-in,threaded_nut,28,0.2,28.2,Ø33.4 mm,Ø37.5 mm,1.5,19
+sanwa-jlf,washer_38,joystick,Sanwa Denshi,JLF 38mm Dust Washer + JLF-P1 Flat Plate,plate_bolt,24,0,24,Ø38.0 mm,53.0 × 95.0 mm,1.2,6
+sanwa-jlf,washer_45,joystick,Sanwa Denshi,JLF Oversized 45mm Dust Washer (35mm Collar Retrofit),plate_bolt,24,0,24,Ø45.0 mm,53.0 × 95.0 mm,1.2,6
+seimitsu-ls32,ss_stepped,joystick,Seimitsu,LS-32 w/ SS Stepped S-Plate (Recommended),plate_bolt,24,0,24,Ø38.0 mm,65.0 × 95.0 mm,1,4.5
+seimitsu-ls32,se_flat,joystick,Seimitsu,LS-32 w/ SE Flat Plate (Thin Metal Only),plate_bolt,24,0,24,Ø38.0 mm,58.0 × 96.0 mm,1,2.5
+korean-lever,full_collar_35mm,joystick,Myoungshin Fanta / Samducksa,Full-Collar Korean Lever (35.0mm Bore),plate_bolt,35,0.2,35.2,Ø45.0 mm,65.0 × 97.0 mm,1.5,12
+korean-lever,low_collar_24mm,joystick,Myoungshin Fanta / Samducksa,Low-Collar Crown 309MJ (24.0mm JLF Bore),plate_bolt,24,0,24,Ø38.0 mm,53.0 × 95.0 mm,1.2,6
+neutrik-d-usb,m3_diagonal,io_connector,Neutrik,Standard D-Type (Ø24mm + Diagonal Ø3.2mm M3),flange_bolt,24,0.2,24.2,26.0 × 31.0 mm,26.0 × 31.0 mm,1,4
+brook-pcb-mount,standard_88x37,pcb_mount,Brook / OpenStick GP2040-CE,88×37mm M3 Standoff Pattern (4×Ø3.2mm),standoff,3.2,0,3.2,—,96.3 × 45.3 mm,,
